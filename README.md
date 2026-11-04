@@ -1,63 +1,82 @@
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=5a7d5a&height=120&section=header&text=shhoryaaa&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=5a7d5a&height=160&section=header&text=shhoryaaa&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Computer%20Vision%20%C2%B7%20Explainable%20ML&descAlignY=58&descSize=15&descColor=d4e0d0" />
 </p>
 
 <p align="center">
-  ![focus](https://img.shields.io/badge/focus-computer%20vision%20·%20explainable%20ML-5a7d5a?style=flat-square) ![base](https://img.shields.io/badge/base-Manipal%20University%20Jaipur-c9b79c?style=flat-square) ![stream](https://img.shields.io/badge/stream-Data%20Science-3d4a3d?style=flat-square)
+  ![focus](https://img.shields.io/badge/focus-systems%20that%20explain%20their%20answers-5a7d5a?style=flat-square)
+  ![base](https://img.shields.io/badge/base-Manipal%20University%20Jaipur-8a9a5b?style=flat-square)
+  ![stream](https://img.shields.io/badge/stream-Data%20Science-3d4a3d?style=flat-square)
 </p>
 
 ## 🌿 About
-I build computer-vision and data-driven systems that can **explain their own answers** — attribution maps, ablation comparisons, and dashboards that surface risk instead of hiding it. Currently studying Data Science at Manipal University Jaipur.
 
-## 🍃 Projects
+I build computer-vision and data-driven systems that **justify their outputs** — attribution maps, ablation comparisons, and dashboards that surface risk instead of hiding it. My work sits at the intersection of applied ML and interfaces that make model behaviour legible to the people using them. Data Science at Manipal University Jaipur.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+> *The model should not be a black box. If it makes a call, the page should show you why.*
 
-**🌱 student-pulse**
-Academic intelligence dashboard — GPA, attendance & risk analytics. Single HTML file, Chart.js.
-→ [repo](https://github.com/shhoryaaa/student-pulse)
+## 🍃 Selected work
 
-</td>
-<td width="50%" valign="top">
+### 🪴 Multi-label vision classification with attribution
+`PyTorch` `EfficientNetV2` `Grad-CAM` `ablation study`
 
-**🌿 naina-campus-safety**
-Privacy-conscious campus safety monitoring: real-time detection, anonymous tracking, restricted-zone alerts.
-→ [repo](https://github.com/shhoryaaa/naina-campus-safety)
+A multi-label image classification pipeline built around the question: **does the model look at what it claims to look at?** Transfer learning from EfficientNetV2, per-class attribution maps via Grad-CAM, and a structured ablation against baseline configurations to isolate which design choices actually move the metric.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+| What | Detail |
+|---|---|
+| Backbone | EfficientNetV2 with transfer learning |
+| Explainability | Grad-CAM attribution per predicted label |
+| Rigour | Ablation sweep + SOTA comparison |
+| Status | Ongoing — paper in preparation |
 
-**🪴 MUJ-DS-2430010318**
-Multi-label vision classification with EfficientNetV2, transfer learning, Grad-CAM attribution, ablation vs. SOTA.
-→ [repo](https://github.com/shhoryaaa/MUJ-DS-2430010318)
+→ [MUJ-DS-2430010318](https://github.com/shhoryaaa/MUJ-DS-2430010318)
 
-</td>
-<td width="50%" valign="top">
+### 🌿 Privacy-first campus safety analytics
+`Python` `OpenCV` `multi-object tracking` `restricted zones`
 
-**🌾 Toolkit**
-![Python](https://img.shields.io/badge/Python-white-5a7d5a?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-white-5a7d5a?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-white-5a7d5a?style=flat-square) ![Chart.js](https://img.shields.io/badge/Chart.js-white-5a7d5a?style=flat-square)
+A campus monitoring system designed around a constraint that most surveillance pipelines ignore: **identify behaviour, not people.** Real-time person detection, anonymous tracking across frames, and restricted-zone alerts — built so the output is a safety signal, not a identity dossier.
 
-</td>
-</tr>
-</table>
+| What | Detail |
+|---|---|
+| Detection | Real-time person detection |
+| Tracking | Anonymous multi-object tracking |
+| Alerts | Restricted-zone violation monitoring |
+| Design principle | Behaviour analytics without identity retention |
+
+→ [naina-campus-safety](https://github.com/shhoryaaa/naina-campus-safety)
+
+### 🌱 Academic risk dashboard, shipped as one file
+`HTML` `Chart.js` `GitHub Pages`
+
+A single-file academic intelligence dashboard: GPA trends, attendance patterns, and early-warning risk indicators — no build step, no backend, no dependencies beyond a CDN. The constraint was the point: **a tool a student can open in a browser and actually use.**
+
+| What | Detail |
+|---|---|
+| Delivery | Single HTML file, zero install |
+| Charts | Chart.js |
+| Signals | GPA · attendance · risk scoring |
+| Hosting | GitHub Pages |
+
+→ [student-pulse](https://github.com/shhoryaaa/student-pulse)
+
+## 🧰 Toolkit
+
+![Python](https://img.shields.io/badge/Python-white-5a7d5a?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-white-5a7d5a?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-white-5a7d5a?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-white-5a7d5a?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-white-5a7d5a?style=flat-square) ![Chart.js](https://img.shields.io/badge/Chart.js-white-5a7d5a?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-white-5a7d5a?style=flat-square)
 
 ## 📄 CV
-A one-page PDF: [download cv.pdf](https://github.com/shhoryaaa/shhoryaaa/raw/main/cv.pdf)
+
+A one-page PDF in the same palette: **[download cv.pdf](https://github.com/shhoryaaa/shhoryaaa/raw/main/cv.pdf)**
 
 ## ✉️ Contact
-- GitHub: [@shhoryaaa](https://github.com/shhoryaaa)
-- LinkedIn: [shhoryaagarwal](https://www.linkedin.com/in/shhoryaagarwal/)
-- Open an issue on any repo above — fastest way to reach me.
+
+- GitHub — [@shhoryaaa](https://github.com/shhoryaaa)
+- LinkedIn — [shhoryaagarwal](https://www.linkedin.com/in/shhoryaagarwal/)
+- Fastest route — open an issue on any repository above.
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shhoryaaa&show_icons=true&hide_title=true&icon_color=5a7d5a&title_color=3d4a3d&text_color=3d4a3d&bg_color=ffffff&border_color=c9b79c" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shhoryaaa&show_icons=true&hide_title=true&icon_color=5a7d5a&title_color=3d4a3d&text_color=3d4a3d&bg_color=ffffff&border_color=8a9a5b" />
 </p>
 
-<p align="center"><sub>This README is generated by a Colab cell — edit the template and re-run to update.</sub></p>
+<p align="center"><sub>🌾 This page is generated by a Colab cell — edit the template and re-run to update.</sub></p>
