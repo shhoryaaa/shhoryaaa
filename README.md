@@ -4,9 +4,11 @@
 </p>
 
 <p align="center">
+
   ![focus](https://img.shields.io/badge/focus-systems%20that%20explain%20their%20answers-5a7d5a?style=flat-square)
   ![base](https://img.shields.io/badge/base-Manipal%20University%20Jaipur-8a9a5b?style=flat-square)
   ![stream](https://img.shields.io/badge/stream-Data%20Science-3d4a3d?style=flat-square)
+
 </p>
 
 ## 🌿 About
@@ -18,7 +20,7 @@ I build computer-vision and data-driven systems that **justify their outputs** �
 ## 🍃 Selected work
 
 ### 🪴 Multi-label vision classification with attribution
-`PyTorch` `EfficientNetV2` `Grad-CAM` `ablation study`
+`TensorFlow` `EfficientNetV2` `Grad-CAM` `ablation study`
 
 A multi-label image classification pipeline built around the question: **does the model look at what it claims to look at?** Transfer learning from EfficientNetV2, per-class attribution maps via Grad-CAM, and a structured ablation against baseline configurations to isolate which design choices actually move the metric.
 
@@ -27,6 +29,7 @@ A multi-label image classification pipeline built around the question: **does th
 | Backbone | EfficientNetV2 with transfer learning |
 | Explainability | Grad-CAM attribution per predicted label |
 | Rigour | Ablation sweep + SOTA comparison |
+| Result | 0.73 macro ROC-AUC (ensemble, 12 classes) |
 | Status | Ongoing — paper in preparation |
 
 → [MUJ-DS-2430010318](https://github.com/shhoryaaa/MUJ-DS-2430010318)
@@ -61,7 +64,7 @@ A single-file academic intelligence dashboard: GPA trends, attendance patterns, 
 
 ## 🧰 Toolkit
 
-![Python](https://img.shields.io/badge/Python-white-5a7d5a?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-white-5a7d5a?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-white-5a7d5a?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-white-5a7d5a?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-white-5a7d5a?style=flat-square) ![Chart.js](https://img.shields.io/badge/Chart.js-white-5a7d5a?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-white-5a7d5a?style=flat-square)
+![Python](https://img.shields.io/badge/Python-white-5a7d5a?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-white-5a7d5a?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-white-5a7d5a?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-white-5a7d5a?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-white-5a7d5a?style=flat-square) ![Chart.js](https://img.shields.io/badge/Chart.js-white-5a7d5a?style=flat-square)
 
 ## 📄 CV
 
