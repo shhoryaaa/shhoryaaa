@@ -1,85 +1,27 @@
+<img src="assets/banner.svg" alt="Shhorya Agarwal. Data science student at Manipal University Jaipur." width="100%">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=5a7d5a&height=160&section=header&text=shhoryaaa&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Computer%20Vision%20%C2%B7%20Explainable%20ML&descAlignY=58&descSize=15&descColor=d4e0d0" />
-</p>
+I'm a B.Tech student in Computer Science (Data Science) at Manipal University Jaipur, graduating in 2028. Most of my work is computer vision and evaluation: I build the model, then check where its numbers might mislead.
 
-<p align="center">
+Right now I'm writing up three research manuscripts and serving as Treasurer of Enactus MUJ. Away from the screen I play tabla, bass and guitar.
 
-  ![focus](https://img.shields.io/badge/focus-systems%20that%20explain%20their%20answers-5a7d5a?style=flat-square)
-  ![base](https://img.shields.io/badge/base-Manipal%20University%20Jaipur-8a9a5b?style=flat-square)
-  ![stream](https://img.shields.io/badge/stream-Data%20Science-3d4a3d?style=flat-square)
+### Selected work
 
-</p>
+**[NAINA: Campus Safety Platform](https://github.com/shhoryaaa/naina-campus-safety)**<br>Anonymous person detection and session-only tracking. No face recognition, no biometrics, no stored raw video. Restricted-zone, crowd-density and after-hours alerts on a live dashboard.<br><sub>YOLOv8 · ByteTrack · Streamlit · Docker</sub>
 
-## 🌿 About
+**Explainable Chest X-ray Classification**<br>A 14-label classifier on 5,606 NIH ChestX-ray14 images with patient-level splits. An EfficientNetV2B0 and DenseNet121 ensemble reaches 0.73 macro ROC-AUC on 12 classes, with Grad-CAM explanations.<br><sub>TensorFlow · EfficientNetV2B0 · Grad-CAM</sub>
 
-I build computer-vision and data-driven systems that **justify their outputs** — attribution maps, ablation comparisons, and dashboards that surface risk instead of hiding it. My work sits at the intersection of applied ML and interfaces that make model behaviour legible to the people using them. Data Science at Manipal University Jaipur.
+### Research
 
-> *The model should not be a black box. If it makes a call, the page should show you why.*
+<sub>Manuscripts in preparation</sub>
 
-## 🍃 Selected work
+- Auditing Entity-Level Financial Sentiment Evaluation
+- Forecasting Crop-Residue Fires Under Detection Bias
+- Effect of Skin-Smoothing Filters on Deepfake Detection
 
-### 🪴 Multi-label vision classification with attribution
-`TensorFlow` `EfficientNetV2` `Grad-CAM` `ablation study`
+### Stack
 
-A multi-label image classification pipeline built around the question: **does the model look at what it claims to look at?** Transfer learning from EfficientNetV2, per-class attribution maps via Grad-CAM, and a structured ablation against baseline configurations to isolate which design choices actually move the metric.
+<img src="assets/stack.svg" alt="Languages: Python, C, C++, Java, SQL, HTML, CSS; AI / ML: TensorFlow, Keras, YOLOv8, ByteTrack, Computer vision, NLP; Tools: Streamlit, Plotly, SQLAlchemy, SQLite, MySQL, Docker, Git, Google Colab, Figma" width="100%">
 
-| What | Detail |
-|---|---|
-| Backbone | EfficientNetV2 with transfer learning |
-| Explainability | Grad-CAM attribution per predicted label |
-| Rigour | Ablation sweep + SOTA comparison |
-| Result | 0.73 macro ROC-AUC (ensemble, 12 classes) |
-| Status | Ongoing — paper in preparation |
+### Elsewhere
 
-→ [MUJ-DS-2430010318](https://github.com/shhoryaaa/MUJ-DS-2430010318)
-
-### 🌿 Privacy-first campus safety analytics
-`Python` `OpenCV` `multi-object tracking` `restricted zones`
-
-A campus monitoring system designed around a constraint that most surveillance pipelines ignore: **identify behaviour, not people.** Real-time person detection, anonymous tracking across frames, and restricted-zone alerts — built so the output is a safety signal, not a identity dossier.
-
-| What | Detail |
-|---|---|
-| Detection | Real-time person detection |
-| Tracking | Anonymous multi-object tracking |
-| Alerts | Restricted-zone violation monitoring |
-| Design principle | Behaviour analytics without identity retention |
-
-→ [naina-campus-safety](https://github.com/shhoryaaa/naina-campus-safety)
-
-### 🌱 Academic risk dashboard, shipped as one file
-`HTML` `Chart.js` `GitHub Pages`
-
-A single-file academic intelligence dashboard: GPA trends, attendance patterns, and early-warning risk indicators — no build step, no backend, no dependencies beyond a CDN. The constraint was the point: **a tool a student can open in a browser and actually use.**
-
-| What | Detail |
-|---|---|
-| Delivery | Single HTML file, zero install |
-| Charts | Chart.js |
-| Signals | GPA · attendance · risk scoring |
-| Hosting | GitHub Pages |
-
-→ [student-pulse](https://github.com/shhoryaaa/student-pulse)
-
-## 🧰 Toolkit
-
-![Python](https://img.shields.io/badge/Python-white-5a7d5a?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-white-5a7d5a?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-white-5a7d5a?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-white-5a7d5a?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-white-5a7d5a?style=flat-square) ![Chart.js](https://img.shields.io/badge/Chart.js-white-5a7d5a?style=flat-square)
-
-## 📄 CV
-
-A one-page PDF in the same palette: **[download cv.pdf](https://github.com/shhoryaaa/shhoryaaa/raw/main/cv.pdf)**
-
-## ✉️ Contact
-
-- GitHub — [@shhoryaaa](https://github.com/shhoryaaa)
-- LinkedIn — [shhoryaagarwal](https://www.linkedin.com/in/shhoryaagarwal/)
-- Fastest route — open an issue on any repository above.
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shhoryaaa&show_icons=true&hide_title=true&icon_color=5a7d5a&title_color=3d4a3d&text_color=3d4a3d&bg_color=ffffff&border_color=8a9a5b" />
-</p>
-
-<p align="center"><sub>🌾 This page is generated by a Colab cell — edit the template and re-run to update.</sub></p>
+[LinkedIn](https://www.linkedin.com/in/shhoryaagarwal) · [Email](mailto:shhoryagarwal@gmail.com)
