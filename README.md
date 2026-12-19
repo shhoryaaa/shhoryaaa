@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Shhorya Agarwal. Data science student at Manipal University Jaipur." width="100%">
+<img src="assets/banner.svg" alt="Shhorya Agarwal. shhoryagarwal@gmail.com." width="100%">
 
 I'm a B.Tech student in Computer Science (Data Science) at Manipal University Jaipur, graduating in 2028. Most of my work is computer vision and evaluation: I build the model, then check where its numbers might mislead.
 
