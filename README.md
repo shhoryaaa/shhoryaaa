@@ -12,7 +12,7 @@ Right now I'm writing up three research manuscripts and serving as Treasurer of 
 
 **[NAINA: Campus Safety Platform](https://github.com/shhoryaaa/naina-campus-safety)**<br>Anonymous person detection and session-only tracking. No face recognition, no biometrics, no stored raw video. Restricted-zone, crowd-density and after-hours alerts on a live dashboard.<br><sub>YOLOv8 · ByteTrack · Streamlit · Docker</sub>
 
-**Explainable Chest X-ray Classification**<br>A 14-label classifier on 5,606 NIH ChestX-ray14 images with patient-level splits. An EfficientNetV2B0 and DenseNet121 ensemble reaches 0.73 macro ROC-AUC on 12 classes, with Grad-CAM explanations.<br><sub>TensorFlow · EfficientNetV2B0 · Grad-CAM</sub>
+**[Explainable Chest X-ray Classification](https://github.com/shhoryaaa/MUJ-DS-2430010318)**<br>A 14-label classifier on 5,606 NIH ChestX-ray14 images with patient-level splits. An EfficientNetV2B0 and DenseNet121 ensemble reaches 0.73 macro ROC-AUC on 12 classes, with Grad-CAM explanations.<br><sub>TensorFlow · EfficientNetV2B0 · Grad-CAM</sub>
 
 ### Research
 
@@ -30,6 +30,6 @@ Right now I'm writing up three research manuscripts and serving as Treasurer of 
 
 ### Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/shhoryaagarwal) · [Email](mailto:shhoryagarwal@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/shhoryaagarwal) · [Email](mailto:shhoryagarwal@gmail.com) · [CV](cv/shhorya-agarwal-cv.pdf)
 
 <img src="assets/footer.svg" alt="Thanks for stopping by. If you have a good dataset or a bad idea, say hello." width="100%">
